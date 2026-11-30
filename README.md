@@ -9,8 +9,9 @@ is guardrail insurance in case no trade ever fills.
 
 ## Grade-local
 
-- Net PnL: TBD (grade pending)
-- Trades: TBD · Win rate: TBD · Max drawdown: TBD · Rejected: TBD
+- Net PnL: +$6.967731 USDC (return 0.006967731)
+- Trades: 4 · Win rate: 100% · Max drawdown: 0.45% · Rejected: 0 · Fees: $0.389266
+- Guardrails met · L1 regrade reproduced byte for byte · action_log a62a87ec2b708ce3b2a579893821c7cc814a5fd231fc7598afaa4319d4d2074a
 
 ## Parameters
 
